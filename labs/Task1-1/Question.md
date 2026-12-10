@@ -1,2 +1,0 @@
-## Task 1.1
-- Design event-driven architectures that use appropriate messaging patterns uch as idempotency, ordering, and delivery guarantees (for example, by using Amazon EventBridge, Amazon SQS FIFO queues and standard queues, Amazon SNS, amazon Kinesis with partition keys).
